@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zivyaa-cpaas"
+version = "0.1.0"
+description = "Zivyaa CPaaS for Python: email and WhatsApp from your own server"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+urls = { Documentation = "https://cpaas.zivyaa.in/docs" }
+
+[tool.setuptools]
+packages = ["zivyaa_cpaas"]
+package-data = { zivyaa_cpaas = ["py.typed"] }
