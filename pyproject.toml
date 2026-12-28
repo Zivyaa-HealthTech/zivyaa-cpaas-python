@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 license-files = ["LICENSE"]
-urls = { Documentation = "https://cpaas.zivyaa.in/docs" }
+urls = { Documentation = "https://cpaas.zivyaa.in/docs", Source = "https://github.com/Zivyaa-HealthTech/zivyaa-cpaas-python", Issues = "https://github.com/Zivyaa-HealthTech/zivyaa-cpaas-python/issues" }
 
 [tool.setuptools]
 packages = ["zivyaa_cpaas"]
