@@ -16,7 +16,7 @@ from urllib.parse import urlencode
 
 from ._api import RESOURCES, Broadcasts, Contacts, Domains, Email, Keys, Messages, Segments, Subaccounts, Suppressions, Templates, Usage, Verify, Webhooks, Whatsapp
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 # A longer wait than this is yours to decide on: the refusal is given to you, with retry_after.
 LONGEST_WAIT = 60
 
