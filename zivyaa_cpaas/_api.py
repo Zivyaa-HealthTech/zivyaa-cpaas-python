@@ -355,6 +355,10 @@ class Whatsapp(_Resource):
         """The file of a message that came in. A link that works for five minutes. Permission: `cpaas.logs.read`."""
         return self._ask("GET", f"/v1/whatsapp/messages/{_part(id)}/media")
 
+    def show_typing(self, id: str) -> Dict[str, Any]:
+        """Show the person "typing…" while you write the answer. On a message the person sent, while the chat’s 24-hour window is open: Meta marks it read (blue ticks) and shows "typing…" for 25 seconds, or until your answer goes. Ask again while you still write. Not a message: nothing is kept or charged. A test key’s is checked and goes nowhere. Needs the WhatsApp permission. Permission: `cpaas.whatsapp.send`."""
+        return self._ask("POST", f"/v1/whatsapp/messages/{_part(id)}/typing")
+
     def list_numbers(self, query: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
         """Your WhatsApp numbers, as Meta rates them. The connected numbers this key may send from, each with Meta’s quality rating (`quality`: GREEN, YELLOW, RED; NA until rated) and Meta’s status of it, read from Meta every hour, and the messaging limit of its WhatsApp account — how many different people it may start chats with in 24 hours (`per_day`; -1: no limit) — with what Meta has restricted. Changes come by the `whatsapp.number.*` and `whatsapp.account.*` webhooks. Needs the logs permission. Permission: `cpaas.logs.read`."""
         return self._ask("GET", "/v1/whatsapp/numbers", query=query)
